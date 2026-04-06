@@ -1,0 +1,25 @@
+{
+  "include": [
+    "src"
+  ],
+  "typeCheckingMode": "off",
+  "reportOptionalMemberAccess": false,
+  "reportGeneralTypeIssues": false,
+  "reportAttributeAccessIssue": false,
+  "reportUnknownMemberType": false,
+  "reportUnknownVariableType": false,
+  "reportUnknownArgumentType": false,
+  "reportMissingImports": "warning",
+  "reportOptionalSubscript": false,
+  "reportOptionalCall": false,
+  "reportOptionalIterable": false,
+  "reportOptionalContextManager": false,
+  "reportOptionalOperand": false,
+  "reportIndexIssue": false,
+  "reportCallIssue": false,
+  "reportOperatorIssue": false,
+  "reportAssignmentType": false,
+  "reportArgumentType": false,
+  "reportReturnType": false,
+  "pythonVersion": "3.11"
+}
